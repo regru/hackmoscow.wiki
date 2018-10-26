@@ -142,7 +142,7 @@ To create a server, push «Add server» button on «Servers» tab. There will be
 ![_Выбор параметров сервера_](https://github.com/vilorij/hackmos/blob/master/6.png)
 
 
-If you need more resources, then you should reconsider the idea of your project.You can use applications, but make sure that the set of incoming software suits you.
+If you need more resources, then you should reconsider the idea of your project.You can use applications, but make sure that the [set of incoming software](https://www.reg.ru/support/hosting-i-servery/oblachnie-serveri-vps/#expanders=c5) suits you.
  
 After creating the server, copy the password and save it: 
 ![_Servers creating process_](https://github.com/vilorij/hackmos/blob/master/7.png)
