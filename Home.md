@@ -113,33 +113,32 @@ For the VPS order follow the link: https://www.reg.ru/cloudvps/order_free?token=
 > _**NOTE**_: It is enough of one account per command.
 > After creating the server, the letter with a root-password will be sent to the specified e-mail.
 
-![Кортинко](https://github.com/vilorij/hackmos/blob/master/3.png)
-_Завершение регистрации в облачных серверах_
- 
- 
-After registration you will be taken to the servers management panel. Ignore the message «Your account is not protected enough». There is no need for this on Hackathon
+![_Завершение регистрации в облачных серверах_](https://github.com/vilorij/hackmos/blob/master/3.png)
 
-![Кортинко](https://github.com/vilorij/hackmos/blob/master/4.png)
-_Панель управления серверами_
  
  
-On the «Service's Balance» tab make sure that the bonus balance is equal to 250 bonuses. If there are no bonuses, refer to REG.RU rack. 
+After registration you will be taken to the servers management panel.  
+Ignore the message «Your account is not protected enough». There is no need for this on Hackathon:
+
+![_VPS control panel_](https://github.com/vilorij/hackmos/blob/master/4.png)
+
+ 
+ 
+On the «Service's Balance» tab make sure that the bonus balance is equal to 250 bonuses. If there are no bonuses, **refer to REG.RU rack**: 
 
 ![Кортинко](https://github.com/vilorij/hackmos/blob/master/5.png)
 _Вкладка «Баланс услуги»_
  
-To create a server, push «Add server» button on «Servers» tab. There will be enough bonuses for three days of work of one Cloud-4 server or two Cloud-3 servers. 
+To create a server, push «Add server» button on «Servers» tab. There will be enough bonuses for three days of work of one Cloud-4 server or two Cloud-3 servers: 
 
-![Кортинко](https://github.com/vilorij/hackmos/blob/master/6.png)
-_Выбор параметров сервера_
+![_Выбор параметров сервера_](https://github.com/vilorij/hackmos/blob/master/6.png)
+
 
 If you need more resources, then you should reconsider the idea of your project.You can use applications, but make sure that the set of incoming software suits you.
  
-After creating the server, copy the password and save it. 
-![Кортинко](https://github.com/vilorij/hackmos/blob/master/7.png)
-_Процесс создания сервера_
+After creating the server, copy the password and save it: 
+![_Servers creating process_](https://github.com/vilorij/hackmos/blob/master/7.png)
  
  
-Click on the server name and go to the server management page. 
-![Кортинко](https://github.com/vilorij/hackmos/blob/master/8.png)
-_Страница управления сервером_
+Click on the server name and go to the server management page: 
+![server management page](https://github.com/vilorij/hackmos/blob/master/8.png)
