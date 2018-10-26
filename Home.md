@@ -1,5 +1,5 @@
 
-> _**NOTE**_: If you have any additional questions beyond this FAQ's - you may refer to REG.RU desk
+> _**NOTE**_: If you have any additional questions beyond this FAQ's - you may refer to the REG.RU desk or ask in Hack.Moscow Hackathon chat 
  
 
 
