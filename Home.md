@@ -1,3 +1,11 @@
+
+> _**NOTE**_: If you have any additional questions beyond this FAQ's - you may refer to REG.RU desk
+ 
+
+
+**Contents:**
+* [VPS with GPU FAQ](#cloudgpu-faq)
+* [CloudVPS FAQ](#instruction-for-cloud-servers) 
 # CloudGPU FAQ
 
 ***
